@@ -1,9 +1,7 @@
-# How to run the code
+# Form-interception demo (Critique 1)
 
-> Make sure you have `pnpm` and `node` installed.
+Classroom reproduction of the attack idea in "Password Managers: Attacks and Defenses" (USENIX Security 2014). The script opens the NYCU portal login page in a local Puppeteer browser and hooks the form's submit event, so whatever is typed into that form is printed to the local console.
 
-- After downloading this archive, unzip it and `cd` into the directory.
-- Run `pnpm install` to install the dependencies.
-- Run `pnpm start` to start the script.
-- Enter your credentials in the login form and press the `Login` button.
-- You will see your credentials logged out in the console.
+It stores nothing, sends nothing over the network, and contains no credentials.
+
+Run: `pnpm install && pnpm start` (Node.js and pnpm).
