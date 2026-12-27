@@ -1,6 +1,6 @@
-# Cryptography Engineering (NYCU, Spring 2025)
+# Cryptography Engineering 
 
-Coursework for NYCU Cryptography Engineering: four quizzes of cipher-breaking, hashing and PKI problems in Python, and a group critique of a USENIX Security 2014 paper on password manager autofill.
+Coursework for Cryptography Engineering: four quizzes of cipher-breaking, hashing and PKI problems in Python, and a group critique of a USENIX Security 2014 paper on password manager autofill.
 Each cipher problem recovers the plaintext automatically: an affine cipher by frequency analysis (a = 17, b = 45), a Caesar cipher by index of coincidence (shift 3), and a Vigenere cipher by IC plus chi-square (key `NYCU`).
 
 | Folder | Topics | What I implemented |
